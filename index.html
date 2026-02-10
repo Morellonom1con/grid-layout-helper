@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Power BI Layout Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Power BI Layout Planner</h1>
+</header>
+
+<section id="controls">
+  <label>Canvas Width <input id="cw" type="number" value="1200"></label>
+  <label>Canvas Height <input id="ch" type="number" value="800"></label>
+  <label>Columns <input id="cols" type="number" value="12"></label>
+  <label>Margin <input id="margin" type="number" value="32"></label>
+  <label>Gutter <input id="gutter" type="number" value="16"></label>
+  <label>Row Height <input id="rowh" type="number" value="80"></label>
+  <button id="init">Initialize</button>
+</section>
+
+<main>
+  <div id="canvas"></div>
+  <pre id="inspector">Click top-left cell, then bottom-right cell</pre>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
