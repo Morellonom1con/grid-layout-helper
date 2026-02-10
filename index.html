@@ -18,12 +18,19 @@
   <label>Columns <input id="cols" type="number" value="12"></label>
   <label>Margin <input id="margin" type="number" value="32"></label>
   <label>Gutter <input id="gutter" type="number" value="16"></label>
-  <label>Row Height <input id="rowh" type="number" value="80"></label>
+  <label>Row <input id="rows" type="number" value="5"></label>
   <button id="init">Initialize</button>
 </section>
 
+
 <main>
-  <div id="canvas"></div>
+  <div id="workspace">
+    <div id="header-bar">Header</div>
+    <div id="filter-bar">Filter Bar</div>
+    <div id="filter-gap"></div>
+    <div id="canvas"></div>
+  </div>
+
   <pre id="inspector">Click top-left cell, then bottom-right cell</pre>
 </main>
 
